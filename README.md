@@ -10,5 +10,3 @@ Música clásica de dominio público, sintetizada en código
 - `modelo.py` — medición (funciones comentadas en español).
 - `render.py` — render 9:16 con PIL + ffmpeg.
 - `tests/` — tests del modelo.
-
-Publicación prevista: martes 15 de junio de 2027, 19:00 CST.
